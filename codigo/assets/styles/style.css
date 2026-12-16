@@ -83,7 +83,7 @@ article {
   font-weight: bold;
 }
 
-.text-hero h3 {
+.texth3  {
   font-family: "Saira Condensed", sans-serif;
   color: var(--secundaria);
   font-size: clamp(36px, 9vw, 96px);
@@ -149,12 +149,10 @@ article {
 
   margin-top: 30px;
 
-
-
   border: 1px solid var(--primaria);
   border-radius: 15px;
 
-  background-color: #d132899d;
+  background-color: #d13289;
   color: var(--secundaria, #F7F7FA);
 
   text-align: center;
@@ -163,6 +161,7 @@ article {
   font-style: normal;
   font-weight: 700;
   line-height: normal;
+  padding: 10px 20px;
 
   cursor: pointer;
   transition: transform 0.3s ease;
@@ -379,7 +378,7 @@ article {
 
 /* Botão do banner */
 
-.banner-adocao a button {
+.banner-adocao a {
   padding: 10px 20px;
 
   border: 1px solid var(--primaria);
@@ -426,7 +425,7 @@ article {
     transform: scale(1.05);
   }
 
-  .banner-adocao a button:hover {
+  .banner-adocao a:hover {
     transform: scale(1.05);
     opacity: 0.8;
   }
@@ -438,7 +437,7 @@ article {
     width: 100%;
   }
 
-  .banner-adocao a button {
+  .banner-adocao a  {
     width: 100%;
   }
  
