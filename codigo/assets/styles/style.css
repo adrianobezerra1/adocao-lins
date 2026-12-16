@@ -15,7 +15,7 @@ body {
    CONTEÚDO PRINCIPAL
 ============================== */
 
-article {
+.article {
   position: relative;
   z-index: 2;
   margin: 0;
