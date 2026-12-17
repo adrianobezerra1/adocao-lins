@@ -260,7 +260,7 @@ aside p {
     gap: 1.25rem;
 }
 
-aside button {
+.btn-saiba-mais {
     display: flex;
     align-items: center;
     justify-content: space-around;

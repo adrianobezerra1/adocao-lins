@@ -64,7 +64,7 @@
 
     /* serve para <a> direto ou para o <button><a> antigo */
     .nav-mobile a,
-    .nav-mobile button {
+    .nav-mobile a {
         flex: 1;
         display: flex;
         justify-content: center;
@@ -78,7 +78,7 @@
         cursor: pointer;
     }
 
-    .nav-mobile svg {
+    .nav-mobile a svg {
         margin: 0;
         width: clamp(1.5rem, 6vw, 1.875rem);
         /* 24 a 30px */
