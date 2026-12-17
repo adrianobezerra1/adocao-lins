@@ -110,9 +110,9 @@ Confira as contribuições de cada integrante no projeto.
 <!-- COMMITS-START -->
 | Integrante | Commits | Arquivos únicos | Alterações em arquivos | Linhas adicionadas | Linhas removidas |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Mateus De Oliveira Pires | 155 | 541 | 2393 | +32046 | -30997 |
+| Mateus De Oliveira Pires | 159 | 541 | 2403 | +32449 | -31408 |
 | Anderson Lucas | 24 | 19 | 54 | +5028 | -2943 |
-| Luis Henrique | 2 | 9 | 9 | +542 | -769 |
+| Luis Henrique | 3 | 12 | 12 | +598 | -837 |
 | Murillo Franca | 3 | 2 | 4 | +79 | -28 |
 | Rafa Amorim | 3 | 9 | 14 | +0 | -0 |
 <!-- COMMITS-END -->
